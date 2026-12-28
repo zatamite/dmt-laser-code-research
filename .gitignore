@@ -1,0 +1,15 @@
+# Virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Keep Track B strictly isolated in its own independent Git repository
+divergent_track/
+
+# OS / temporary scratch
+*.tmp
+Thumbs.db
+.DS_Store

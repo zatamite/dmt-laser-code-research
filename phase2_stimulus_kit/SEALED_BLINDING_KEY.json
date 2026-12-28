@@ -1,0 +1,8 @@
+{
+  "BLIND-01": "Arm_E_calib_glyphs",
+  "BLIND-02": "Arm_C_goodman_synth",
+  "BLIND-03": "Arm_F_rotating_diffuser",
+  "BLIND-04": "Arm_A_laser_raw",
+  "BLIND-05": "Arm_D_incoherent_led",
+  "BLIND-06": "Arm_B_phase_scrambled"
+}

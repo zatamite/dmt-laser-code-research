@@ -1,0 +1,34 @@
+{
+  "url": "https://dmtcode.com/data.json",
+  "version": "4.2",
+  "dateModified": "2026-12-28",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "sha256": "1386ee7469464768af5812dd6cfc9b0bbef9390dcb08128d1f4c252260c38ad2",
+  "bytes": 7053362,
+  "counts": {
+    "total": 697,
+    "returned": 697,
+    "bibliography": 322,
+    "bibliography_with_full_text": 45,
+    "trials": 266,
+    "symbols": 94,
+    "symbols_community": 94,
+    "symbols_curated": 0,
+    "symbols_unreviewed": 0,
+    "symbols_review_overdue": 0,
+    "theories": 20,
+    "events": 61,
+    "articles": 15,
+    "registry_glyphs": 77,
+    "guides": 1,
+    "retreats": 22
+  },
+  "actual_lengths": {
+    "items": 697,
+    "symbols": 94,
+    "registry_glyphs": 77,
+    "theories": 20,
+    "events": 61,
+    "articles": 15
+  }
+}

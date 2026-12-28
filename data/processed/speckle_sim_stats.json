@@ -1,0 +1,10 @@
+{
+  "n_extracted": 100,
+  "goodman_speckle_contrast_mean": 0.9901,
+  "goodman_speckle_contrast_std": 0.0101,
+  "incoherent_control_contrast": 0.0014,
+  "contrast_ratio_coherent_vs_incoherent": 713.68,
+  "static_photo_repeat_iou": 1.0,
+  "small_phase_drift_iou": 0.629,
+  "large_phase_drift_iou": 0.3383
+}

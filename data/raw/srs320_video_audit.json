@@ -1,0 +1,76 @@
+{
+  "video_url": "https://www.youtube.com/watch?v=R0BDoAH1cQs",
+  "user_linked_timestamp_s": 935,
+  "video_title": "The DMT Laser Experiment That Made People Question Reality",
+  "channel": "Shawn Ryan Clips",
+  "upload_date": "2026-07-09",
+  "duration_s": 1171,
+  "full_episode_ref": "Shawn Ryan Show #320 (Danny Goler), with opening clip from SRS #253 (Chase Hughes)",
+  "collaborators_named": [
+    {"name": "Danny Goler", "role": "Founder, Code of Reality; main interviewee"},
+    {"name": "Chase Hughes", "role": "Opening clip (SRS #253); behavioral analyst; proposed the name 'Veilbreak'"},
+    {"name": "Chris Paris", "role": "Audio/transcript rendered as 'Chris Bars'; Apple Vision Pro labeling software"},
+    {"name": "Sterling Cooley", "role": "Audio/transcript rendered as 'Sterling Cole'; EEG / brain-scan expert & film producer"}
+  ],
+  "platforms_and_tools_cited": [
+    {"name": "codeofreality.org", "status": "public non-profit portal"},
+    {"name": "veilbreak.ai", "status": "public web registry; /api/experiments returns 401 Unauthorized without API access"},
+    {"name": "Apple Vision Pro + EEG radial-menu software", "status": "unpublished / internal prototype; no open raw dataset"}
+  ],
+  "timestamped_claims_and_contradictions": [
+    {
+      "time_range": "00:00-00:26",
+      "speaker": "Danny Goler",
+      "claim": "Taking a high-resolution photograph of the laser band and placing it inside Apple Vision Pro (VR) while smoking DMT still displays the code, except it is static instead of moving.",
+      "scientific_implication": "Strong falsifier of 'seeing through the physical wall' or real-time quantum wall probing. Points directly to a 2D stimulus spatial-frequency property (coherent laser speckle frozen in pixels) interacting with 5-HT2A visual cortex processing."
+    },
+    {
+      "time_range": "00:28-03:55",
+      "speaker": "Chase Hughes (SRS #253)",
+      "claim": "Describes using a DeWalt laser level diffused to ~6 inches wide; claims 'you can see through the wall', that 'the code changes on your arm', and that 'two or three people lined up all see the same exact characters' permanently fixed in place.",
+      "scientific_implication": "Contains two strong factual claims later contradicted or walked back by Danny Goler himself within the same clip."
+    },
+    {
+      "time_range": "04:21-06:15",
+      "speaker": "Danny Goler",
+      "claim": "Describes Apple Vision Pro + EEG prototype: user clicks where they see a symbol, capturing +/-5 s EEG window and location, then chooses from a 6-symbol radial menu of 'topologically most commonly reported symbols'. Aims to build a 'Rosetta Stone'. Explicitly clarifies at 06:00: 'Now, this is not yet the case, I want to be very clear' regarding cross-individual identical symbol at identical location.",
+      "scientific_implication": "Forced-choice 6-symbol radial menu injects severe confirmation/anchoring bias and destroys freehand topological discovery. Also explicitly refutes Chase Hughes' claim that cross-individual coordinate-locked overlap has been proven."
+    },
+    {
+      "time_range": "06:18-07:35",
+      "speaker": "Danny Goler",
+      "claim": "Estimates 'in the thousands' of people have seen it based on back-of-the-envelope email volume ~2 years ago; cites veilbreak.ai as an open-source repository ('like GitHub') logging wavelength, distance, substance anonymously.",
+      "scientific_implication": "No audited participant-level raw dataset exists publicly for the 'thousands' estimate. Self-selected anonymous submissions lack denominator (null/non-responder) tracking."
+    },
+    {
+      "time_range": "07:35-08:30",
+      "speaker": "Danny Goler",
+      "claim": "Reports ketamine 'definitely doesn't work'; N,N-DMT works; 5-MeO-DMT produces even clearer code that unfolds into 'schematics' / 'blueprints' like the movie Contact.",
+      "scientific_implication": "Consistent with receptor pharmacology: N,N-DMT and 5-MeO-DMT are potent 5-HT2A/5-HT1A serotonergic agonists driving cortical hyper-excitability and relaxed priors, whereas ketamine is primarily an NMDA antagonist."
+    },
+    {
+      "time_range": "08:30-11:08",
+      "speaker": "Danny Goler",
+      "claim": "Some report seeing it in ambient sunlight (unverified if same code). Works with any laser wavelength; recommends red (650 nm) <5 mW purely because lower frequency causes less headache/eye fatigue than green/blue.",
+      "scientific_implication": "Weakens any wavelength-specific 'resonance key' theory; supports generic coherent speckle contrast + viewing comfort."
+    },
+    {
+      "time_range": "11:38-12:40",
+      "speaker": "Danny Goler",
+      "claim": "Directly corrects Chase Hughes: does NOT recommend DeWalt lasers (too thin, overpowered); states 'as far as we know, the content is not really changing on anything, not on your skin, not on nothing.'",
+      "scientific_implication": "Directly contradicts Chase Hughes' arm-change claim; underscores high inter-rater narrative divergence even among the experiment's core promoters."
+    },
+    {
+      "time_range": "13:00-14:55",
+      "speaker": "Danny Goler",
+      "claim": "Claims blinding/misdirection tests ('told them to see giraffes') still returned 'weird Asian-looking things' resembling Japanese Katakana, Hebrew, or Aramaic, plus some numbers — not ones and zeros. Claims they form realistic 'hyper-object' structures.",
+      "scientific_implication": "Testable against Changizi et al. (2006) universal natural-scene contour junction statistics — human writing systems (Katakana, Hebrew, Aramaic) evolved specifically to mimic L/T/X junctions found in natural visual scenes and V1 filters."
+    },
+    {
+      "time_range": "15:00-19:00",
+      "speaker": "Danny Goler",
+      "claim": "Explicitly separates personal belief from scientific evidence: believes entities/simulation architects are gently disclosing a computational universe ('monkey playing with tools' analogy). Links to holographic principle.",
+      "scientific_implication": "Metaphysical interpretation layered on top of unverified empirical claims; holographic principle in physics concerns AdS/CFT boundary-bulk duality and does NOT predict visible Katakana in a 650 nm hardware-store laser."
+    }
+  ]
+}

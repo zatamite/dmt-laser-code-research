@@ -1,0 +1,22 @@
+{
+  "smoke_test_null_cohort": {
+    "n_observers_with_marks": 12,
+    "total_marks": 48,
+    "observed_mean_nn_px": 216.478,
+    "null_mean_nn_px": 205.936,
+    "null_p01_nn_px": 171.592,
+    "null_p05_nn_px": 180.374,
+    "empirical_p_value": 0.749825,
+    "passes_prereg_alpha_0001": false
+  },
+  "smoke_test_planted_h3_cohort": {
+    "n_observers_with_marks": 12,
+    "total_marks": 48,
+    "observed_mean_nn_px": 101.703,
+    "null_mean_nn_px": 205.71,
+    "null_p01_nn_px": 172.19,
+    "null_p05_nn_px": 180.254,
+    "empirical_p_value": 0.0001,
+    "passes_prereg_alpha_0001": true
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "codeofreality_home": {
+    "url": "https://codeofreality.org",
+    "status": 200,
+    "bytes": 3758,
+    "title": "COR: Non-Profit Scientific Research",
+    "text_excerpt": "COR: Non-Profit Scientific Research"
+  },
+  "veilbreak_home": {
+    "url": "https://veilbreak.ai",
+    "status": 200,
+    "bytes": 53669,
+    "title": "Project Veilbreak ∗ Cognitive Physics Research Framework",
+    "text_excerpt": "Project Veilbreak ∗ Cognitive Physics Research Framework Project Veilbreak Home Data API MCP Server About Home Data API MCP Server About Join Discord 1,338 Browse Data Toggle theme Login We are at the precipice of a new understanding about the nature of our universe. We are learning that consciousness and physics are linked in ways that have never before been possible to explore globally, together, in the open. Until now. View Protocols View Experiments About Project Veilbreak aims to explore and advance a new field, cognitive physics, in the open, for everyone, everywhere. This effort is an extension of the work we&#x27;re doing at Code of Reality and part of the vision of transforming our understanding of the world in which we live in and love. The first step in realizing the vision of this work is focused on building a structured framework for documenting experimental protocols and collecting experiment data from community members, facilitators and collaborators. We’re building this system from the ground up, designed to facilitate scientific research by standardizing data collection and making it accessible through a user-friendly interface and comprehensive API, with AI interfaces for community members curious about our work. Our research focuses on the intersection of cognition and physics. Our first proof point is an exploration of visual perception, laser diffraction, and altered states of consciousness. By creating standardized protocols and collecting consistent data across multiple modalities and other visual effects, we aim to better understand the universe we inhabit; to create practices, methods, technologies and systems that advance what we as humans can do. The platform enables researchers to document protocols with detailed parameters, methodologies, and equipment specifications, while allowing community members to contribute their experimental results through a structured questionnaire system that captures both quantitative and qualitative data. Da"
+  },
+  "veilbreak_experiments": {
+    "url": "https://veilbreak.ai/experiments",
+    "status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "veilbreak_api_access": {
+    "url": "https://veilbreak.ai/api-access",
+    "status": 200,
+    "bytes": 40316,
+    "title": "Project Veilbreak ∗ Cognitive Physics Research Framework",
+    "text_excerpt": "Project Veilbreak ∗ Cognitive Physics Research Framework Project Veilbreak Home Data API MCP Server About Home Data API MCP Server About Join Discord 1,338 Browse Data Toggle theme Login API Access Generate and manage your API key for read-only access to Protocols and Experiments Get Started Generate an API key to access the Veilbreak API programmatically No account required: Just provide your email address to generate a key One key per email: Each email can have one active API key 30-day validity: Keys expire after 30 days and must be regenerated Read-only access: API keys provide access to view Protocols and Experiments only Generate API Key Authentication Include your API key in the Authorization header Authorization Header Authorization: Bearer YOUR_API_KEY Example Request Sample API call using cURL Get All Protocols curl -X GET https://veilbreak.ui/api/protocols \\ -H &quot;Authorization: Bearer YOUR_API_KEY&quot; \\ -H &quot;Content-Type: application/json&quot; Get Single Experiment curl -X GET https://veilbreak.ui/api/experiments/1 \\ -H &quot;Authorization: Bearer YOUR_API_KEY&quot; \\ -H &quot;Content-Type: application/json&quot; Example Response Sample API response with pagination metadata (author information is excluded for API requests) { &quot;data&quot;: [ { &quot;id&quot;: 4, &quot;title&quot;: &quot;Code of Reality Protocol&quot;, &quot;content&quot;: &quot;&lt;h2&gt;Protocol Description&lt;/h2&gt;...&quot;, &quot;date&quot;: &quot;2024-01-08T12:00:00Z&quot;, &quot;laser_wavelength&quot;: 650, &quot;laser_power&quot;: 1, &quot;substance_dose&quot;: 1000, &quot;projection_distance&quot;: 1.5, &quot;substance&quot;: &quot;N,N-DMT&quot;, &quot;equipment&quot;: [&quot;Laser Pointer&quot;, &quot;Diffraction Grating&quot;], &quot;laser_class&quot;: &quot;Class 2&quot;, &quot;tags&quot;: [&quot;diffraction&quot;, &quot;visual-phenomena&quot;] } ], &quot;pagination&quot;: { &quot;page&quot;: 1, &quot;per_page&quot;: 10, &quot;total&quot;: 15, &quot;total_pages&q"
+  },
+  "veilbreak_api_experiments": {
+    "url": "https://veilbreak.ai/api/experiments",
+    "status": 401,
+    "error": "HTTP Error 401: Unauthorized"
+  }
+}
