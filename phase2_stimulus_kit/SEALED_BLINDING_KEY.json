@@ -1,8 +1,9 @@
 {
-  "BLIND-01": "Arm_E_calib_glyphs",
-  "BLIND-02": "Arm_C_goodman_synth",
-  "BLIND-03": "Arm_F_rotating_diffuser",
-  "BLIND-04": "Arm_A_laser_raw",
+  "BLIND-01": "Arm_B2_iaaft_hist_matched",
+  "BLIND-02": "Arm_A_laser_raw",
+  "BLIND-03": "Arm_E_calib_glyphs",
+  "BLIND-04": "Arm_F_rotating_diffuser",
   "BLIND-05": "Arm_D_incoherent_led",
-  "BLIND-06": "Arm_B_phase_scrambled"
+  "BLIND-06": "Arm_C_goodman_synth",
+  "BLIND-07": "Arm_B_phase_scrambled"
 }

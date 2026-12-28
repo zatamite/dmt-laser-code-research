@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this empirical audit, stimulus kit, or report, please cite it as below."
+title: "The DMT Laser 'Code' Explained: An Independent Audit of the Claims, the Data, and the Physics"
+type: software
+authors:
+  - given-names: Peter
+    family-names: Farell
+    alias: zatamite
+version: 1.0.0
+date-released: 2026-12-28
+license: CC-BY-4.0
+repository-code: "https://github.com/zatamite/dmt-laser-code-research"
+url: "https://github.com/zatamite/dmt-laser-code-research"
+keywords:
+  - DMT
+  - laser speckle
+  - visual perception
+  - pareidolia
+  - psychedelic research
+  - open science
+  - data audit
+  - simulation hypothesis
+  - Fourier phase scrambling
+  - IAAFT
+abstract: >-
+  A plain-language, reproducible open-data audit of the viral "DMT laser code"
+  claim popularized by Danny Goler (Shawn Ryan Show #320; IPI Letters 2025).
+  Analyzing the public CC-BY-4.0 dmtcode.com v4.2 dataset alongside a 650 nm
+  Goodman laser-speckle optics simulation, an independently isolated divergent
+  study (Track B), and deep vision embeddings (CLIP ViT-L/14, DINOv2-Large,
+  100,352 speckle crops), we separate real optical/neuroscience signal from
+  dataset artifacts, self-correct an initial priming overclaim exposed by
+  forensic burst removal, and release a calibrated 7-arm blinded stimulus kit
+  (including 2D IAAFT histogram-matched phase-scrambled controls).

@@ -1,0 +1,57 @@
+{
+  "title": "The DMT Laser 'Code' Explained: An Independent Audit of the Claims, the Data, and the Physics",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-28",
+  "creators": [
+    {
+      "name": "Farell, Peter",
+      "affiliation": "Independent Researcher (zatamite)"
+    }
+  ],
+  "description": "<p>A plain-language, reproducible open-data investigation into the viral 'DMT laser code' claim (Danny Goler, Shawn Ryan Show #320; IPI Letters 2025). Combining a forensic audit of the public CC-BY-4.0 <em>dmtcode.com</em> v4.2 archive, classical 650 nm Goodman laser-speckle physics, an independently isolated divergent study (Track B: closed-eye counter-examples, Paleolithic/entoptic motifs, symmetry eigenmodes, and D4 twin hunting), and foundation vision models (CLIP ViT-L/14, DINOv2-Large, and a 100,352-crop GPU speckle manifold), this paper separates real visual neuroscience from hype, data artifacts, and priming confounds.</p><p>Key findings: (1) Major public-dataset artifacts explain much of the apparent 'digital' structure (18 programmatic 3x3 orthogonal grid templates mixed into human drawings, 0/94 negative reports logged, 64/77 empty stroke vectors, and 21/73 human drawings from a single submitter's 2026-10-18 note sheet); (2) After removing that single-submitter burst, an apparent DINOv2 priming gap collapses (p = 0.484) while a smaller CLIP style gap shrinks 3.5x (p = 0.0003); (3) Across classical topology, D4 twins, CLIP, and DINOv2, unstructured random doodles match the human sketches closer than Katakana, Hebrew, Math operators, Greek, or Latin — and zero ordered multi-symbol sequences exist for decipherment; (4) We release a calibrated, blinded 7-arm static stimulus kit featuring a 2D IAAFT histogram-matched phase-scrambled control (Arm B2) and rotating-diffuser control (Arm F), along with a candid assessment of which future experiments are genuinely worth running.</p>",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "DMT",
+    "laser speckle",
+    "code of reality",
+    "visual perception",
+    "psychedelic research",
+    "data audit",
+    "Fourier phase scrambling",
+    "IAAFT",
+    "CLIP",
+    "DINOv2",
+    "pareidolia",
+    "open science"
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/zatamite/dmt-laser-code-research",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/zatamite/dmt-visible-language-divergent",
+      "relation": "references",
+      "resource_type": "software"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.17816519",
+      "relation": "cites",
+      "resource_type": "dataset"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.59973/ipil.158",
+      "relation": "reviews",
+      "resource_type": "publication-other"
+    }
+  ],
+  "language": "eng",
+  "notes": "All primary data analyses ran reproducibly on CPU; Phase 1B deep vision embeddings (CLIP ViT-L/14, DINOv2-Large, 100,352 Goodman speckle crops) ran on a Colab L4 GPU."
+}

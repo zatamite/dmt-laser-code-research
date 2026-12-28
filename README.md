@@ -10,7 +10,9 @@ CPU-only, reproducible open-data investigation into the **DMT 650 nm laser "code
 
 ## Core Documents & Visual Plates
 
-- **Formal Whitepaper (Wheat vs. Chaff + Thesis + Rosetta-Stone Verdict):** [REPORT_THESIS_AND_ROSETTA_VERDICT.md](REPORT_THESIS_AND_ROSETTA_VERDICT.md)
+- **Public Plain-English Paper (Zenodo Preprint Package):** [The_DMT_Laser_Code_Explained.md](paper/The_DMT_Laser_Code_Explained.md) · [PDF (`12` pages)](paper/The_DMT_Laser_Code_Explained.pdf) · [Zenodo Upload Guide](paper/ZENODO_UPLOAD_GUIDE.md) · [`CITATION.cff`](CITATION.cff) · [`.zenodo.json`](.zenodo.json)
+- **Clean 42-Drawing / Burst-Removed Neural Audit:** [`outputs/metrics/clean_neural_audit.json`](outputs/metrics/clean_neural_audit.json) (`src/07_clean_neural_audit.py`)
+- **Technical Whitepaper (H0–H3 Matrix & Full Source Index):** [REPORT_THESIS_AND_ROSETTA_VERDICT.md](REPORT_THESIS_AND_ROSETTA_VERDICT.md)
 - **Pre-Registered Blinded Experimental Redesign:** [PHASE2_BLINDED_PROTOCOL.md](PHASE2_BLINDED_PROTOCOL.md)
 - **Phase 2 Blinded Stimulus Kit (`Arm A–F` + 10k-Perm Harness):** [`phase2_stimulus_kit/`](phase2_stimulus_kit/)
 - **Visual Evidence Plates:**

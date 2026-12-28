@@ -1,5 +1,7 @@
 {
+  "version": "2.0_iaaft_unclipped",
   "arm_a_origin": "synthetic_goodman_reference_standin",
+  "target_mean_lum": 0.15,
   "frame_size": [
     720,
     1280
@@ -8,59 +10,112 @@
     180,
     540
   ],
+  "arm_a_vs_b1_psd_rel_l2_pre_clip": 9.51e-10,
+  "arm_a_vs_b1_psd_rel_l2_post_clip": 0.27258,
+  "arm_a_vs_b2_iaaft_psd_rel_l2": 0.00157,
+  "arm_a_vs_b2_pearson_r": 0.0,
+  "calibration_ground_truth": [
+    {
+      "shape": "triangle",
+      "cx": 223,
+      "cy": 265,
+      "radius_px": 28,
+      "delta_lum": 0.055
+    },
+    {
+      "shape": "cross_circle",
+      "cx": 680,
+      "cy": 334,
+      "radius_px": 28,
+      "delta_lum": 0.055
+    },
+    {
+      "shape": "trident",
+      "cx": 1024,
+      "cy": 385,
+      "radius_px": 28,
+      "delta_lum": 0.055
+    }
+  ],
   "arms": {
     "Arm_A_laser_raw": {
-      "roi_mean_lum": 0.2811,
-      "roi_std_lum": 0.2562,
-      "speckle_contrast_C": 0.9112,
-      "intensity_skewness": 1.2143,
-      "intensity_excess_kurtosis": 0.7718,
-      "gabor_wta_mean": 0.216,
-      "gabor_wta_p99": 0.5173,
-      "orientation_anisotropy": 1.3945,
-      "skeleton_density": 0.02171,
+      "roi_mean_lum": 0.1454,
+      "roi_std_lum": 0.1457,
+      "speckle_contrast_C": 1.0015,
+      "pct_clipped_zero": 0.066,
+      "pct_clipped_one": 0.076,
+      "intensity_skewness": 1.9518,
+      "intensity_excess_kurtosis": 5.2015,
+      "gabor_wta_mean": 0.2024,
+      "gabor_wta_p99": 0.5805,
+      "orientation_anisotropy": 1.3889,
+      "skeleton_density": 0.01996,
       "files": {
         "mono16": "phase2_stimulus_kit\\stimuli\\Arm_A_laser_raw_16bit_mono.png",
         "preview_rgb8": "phase2_stimulus_kit\\stimuli\\Arm_A_laser_raw_650nm_preview.png",
-        "sha256_16bit": "f1f495d999203b3c"
+        "sha256_16bit": "b397aa663bdfb022"
       }
     },
     "Arm_B_phase_scrambled": {
-      "roi_mean_lum": 0.2847,
-      "roi_std_lum": 0.22,
-      "speckle_contrast_C": 0.7729,
-      "intensity_skewness": 0.5359,
-      "intensity_excess_kurtosis": -0.3353,
-      "gabor_wta_mean": 0.2307,
-      "gabor_wta_p99": 0.4661,
-      "orientation_anisotropy": 1.4108,
-      "skeleton_density": 0.0284,
+      "roi_mean_lum": 0.1507,
+      "roi_std_lum": 0.1233,
+      "speckle_contrast_C": 0.8181,
+      "pct_clipped_zero": 16.642,
+      "pct_clipped_one": 0.0,
+      "intensity_skewness": 0.6219,
+      "intensity_excess_kurtosis": -0.196,
+      "gabor_wta_mean": 0.2325,
+      "gabor_wta_p99": 0.473,
+      "orientation_anisotropy": 1.4129,
+      "skeleton_density": 0.02681,
       "files": {
         "mono16": "phase2_stimulus_kit\\stimuli\\Arm_B_phase_scrambled_16bit_mono.png",
         "preview_rgb8": "phase2_stimulus_kit\\stimuli\\Arm_B_phase_scrambled_650nm_preview.png",
-        "sha256_16bit": "9015616c473715c8"
+        "sha256_16bit": "15e10ad3a7645776"
+      }
+    },
+    "Arm_B2_iaaft_hist_matched": {
+      "roi_mean_lum": 0.1346,
+      "roi_std_lum": 0.1351,
+      "speckle_contrast_C": 1.0039,
+      "pct_clipped_zero": 0.054,
+      "pct_clipped_one": 0.037,
+      "intensity_skewness": 2.0079,
+      "intensity_excess_kurtosis": 5.6866,
+      "gabor_wta_mean": 0.1994,
+      "gabor_wta_p99": 0.6112,
+      "orientation_anisotropy": 1.379,
+      "skeleton_density": 0.01912,
+      "files": {
+        "mono16": "phase2_stimulus_kit\\stimuli\\Arm_B2_iaaft_hist_matched_16bit_mono.png",
+        "preview_rgb8": "phase2_stimulus_kit\\stimuli\\Arm_B2_iaaft_hist_matched_650nm_preview.png",
+        "sha256_16bit": "cfe8aa80158acafa"
       }
     },
     "Arm_C_goodman_synth": {
-      "roi_mean_lum": 0.2812,
-      "roi_std_lum": 0.2562,
-      "speckle_contrast_C": 0.9112,
-      "intensity_skewness": 1.2107,
-      "intensity_excess_kurtosis": 0.7592,
-      "gabor_wta_mean": 0.2193,
-      "gabor_wta_p99": 0.4906,
-      "orientation_anisotropy": 1.3956,
-      "skeleton_density": 0.01968,
+      "roi_mean_lum": 0.1454,
+      "roi_std_lum": 0.1452,
+      "speckle_contrast_C": 0.9985,
+      "pct_clipped_zero": 0.065,
+      "pct_clipped_one": 0.075,
+      "intensity_skewness": 1.9129,
+      "intensity_excess_kurtosis": 4.9069,
+      "gabor_wta_mean": 0.2016,
+      "gabor_wta_p99": 0.5784,
+      "orientation_anisotropy": 1.3885,
+      "skeleton_density": 0.01894,
       "files": {
         "mono16": "phase2_stimulus_kit\\stimuli\\Arm_C_goodman_synth_16bit_mono.png",
         "preview_rgb8": "phase2_stimulus_kit\\stimuli\\Arm_C_goodman_synth_650nm_preview.png",
-        "sha256_16bit": "e2874b551554ab22"
+        "sha256_16bit": "ca64d3cea9c0797e"
       }
     },
     "Arm_D_incoherent_led": {
-      "roi_mean_lum": 0.2982,
-      "roi_std_lum": 0.0046,
+      "roi_mean_lum": 0.1491,
+      "roi_std_lum": 0.0023,
       "speckle_contrast_C": 0.0155,
+      "pct_clipped_zero": 0.0,
+      "pct_clipped_one": 0.0,
       "intensity_skewness": -3.2082,
       "intensity_excess_kurtosis": 10.0425,
       "gabor_wta_mean": 0.0667,
@@ -70,29 +125,33 @@
       "files": {
         "mono16": "phase2_stimulus_kit\\stimuli\\Arm_D_incoherent_led_16bit_mono.png",
         "preview_rgb8": "phase2_stimulus_kit\\stimuli\\Arm_D_incoherent_led_650nm_preview.png",
-        "sha256_16bit": "de72be8c83ce8c56"
+        "sha256_16bit": "c8ba29904e38bb8f"
       }
     },
     "Arm_E_calib_glyphs": {
-      "roi_mean_lum": 0.2986,
-      "roi_std_lum": 0.0066,
-      "speckle_contrast_C": 0.0221,
-      "intensity_skewness": 4.1764,
-      "intensity_excess_kurtosis": 59.4413,
-      "gabor_wta_mean": 0.0596,
-      "gabor_wta_p99": 1.0813,
-      "orientation_anisotropy": 1.065,
-      "skeleton_density": 0.01295,
+      "roi_mean_lum": 0.1493,
+      "roi_std_lum": 0.0038,
+      "speckle_contrast_C": 0.0255,
+      "pct_clipped_zero": 0.0,
+      "pct_clipped_one": 0.0,
+      "intensity_skewness": 6.6231,
+      "intensity_excess_kurtosis": 90.0394,
+      "gabor_wta_mean": 0.0549,
+      "gabor_wta_p99": 1.1715,
+      "orientation_anisotropy": 1.069,
+      "skeleton_density": 0.01202,
       "files": {
         "mono16": "phase2_stimulus_kit\\stimuli\\Arm_E_calib_glyphs_16bit_mono.png",
         "preview_rgb8": "phase2_stimulus_kit\\stimuli\\Arm_E_calib_glyphs_650nm_preview.png",
-        "sha256_16bit": "4e669261bf995da4"
+        "sha256_16bit": "f70030994341b6b5"
       }
     },
     "Arm_F_rotating_diffuser": {
-      "roi_mean_lum": 0.2986,
-      "roi_std_lum": 0.0304,
+      "roi_mean_lum": 0.1493,
+      "roi_std_lum": 0.0152,
       "speckle_contrast_C": 0.1018,
+      "pct_clipped_zero": 0.0,
+      "pct_clipped_one": 0.0,
       "intensity_skewness": 0.1695,
       "intensity_excess_kurtosis": -0.0071,
       "gabor_wta_mean": 0.2284,
@@ -102,34 +161,8 @@
       "files": {
         "mono16": "phase2_stimulus_kit\\stimuli\\Arm_F_rotating_diffuser_16bit_mono.png",
         "preview_rgb8": "phase2_stimulus_kit\\stimuli\\Arm_F_rotating_diffuser_650nm_preview.png",
-        "sha256_16bit": "a9b230ac2e4460b9"
+        "sha256_16bit": "bd30542dcef4f4fa"
       }
     }
-  },
-  "arm_a_vs_b_psd_rel_l2_exact": 8.73e-10,
-  "arm_a_vs_b_psd_rel_l2_clipped01": 0.24384,
-  "calibration_ground_truth": [
-    {
-      "shape": "triangle",
-      "cx": 223,
-      "cy": 265,
-      "radius_px": 28,
-      "delta_lum": 0.085
-    },
-    {
-      "shape": "cross_circle",
-      "cx": 680,
-      "cy": 334,
-      "radius_px": 28,
-      "delta_lum": 0.085
-    },
-    {
-      "shape": "trident",
-      "cx": 1024,
-      "cy": 385,
-      "radius_px": 28,
-      "delta_lum": 0.085
-    }
-  ],
-  "physics_catch": "Arm A (coherent speckle) and Arm B (exact 2D Fourier phase-scrambled) share an IDENTICAL radial power spectrum (rel L2 error ~ 0), yet Arm A retains high positive skewness (bright speckle hotspots, negative-exponential Goodman PDF) whereas Arm B converges toward symmetric Gaussian intensity (Central Limit Theorem). If human DMT subjects report more glyphs in Arm A than Arm B, a follow-up Arm B2 (histogram-matched + phase-scrambled) distinguishes bright-hotspot nonlinearity from true structured spatial phase!"
+  }
 }
