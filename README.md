@@ -6,6 +6,7 @@ CPU-only, reproducible open-data investigation into the **DMT 650 nm laser "code
 
 - **1-Click Colab L4 / A100 / H100 (Phase 1B):** [Open `phase1b_gpu_clip_dinov2_speckle_null.ipynb` in Colab](https://colab.research.google.com/github/zatamite/dmt-laser-code-research/blob/main/colab/phase1b_gpu_clip_dinov2_speckle_null.ipynb) — auto-fetches `benchmarks.npz` & `benchmarks_meta.json` directly from GitHub, **auto-tunes VRAM batch sizes for L4 (24 GB) / A100 / H100**, **auto-saves all outputs to Google Drive** (`/content/drive/MyDrive/DMT_Laser_Research/phase1b_outputs/`), flushes FUSE cache, and **auto-disconnects the runtime** (`runtime.unassign()`).
 - **Dedicated Google Drive Workspace:** [`DMT_Laser_Research`](https://drive.google.com/drive/folders/1EIPt4vBW2P5j-kM6M2wcJNm4_bhNOhlU) (`phase1b_outputs/`, `track_a_reports/`, `track_b_divergent/`)
+- **Google NotebookLM Workspace:** [DMT Laser Code Research (Track A + Divergent Track B)](https://notebook.google.com/notebook/58408bf5-89aa-4f65-b3c4-0c7877dfbcda)
 - **Separate Independent Divergent Study (Track B):** [`zatamite/dmt-visible-language-divergent`](https://github.com/zatamite/dmt-visible-language-divergent) — maintained in its own isolated Git repository (closed-eye counter-examples, Paleolithic/entoptic sign families, symmetry eigenmodes, and forensic D₄ twin hunt).
 
 ## Core Documents & Visual Plates
