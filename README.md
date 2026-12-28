@@ -20,6 +20,7 @@ CPU-only, reproducible open-data investigation into the **DMT 650 nm laser "code
   - [`fig04_changizi_topology_and_scripts.png`](outputs/figures/fig04_changizi_topology_and_scripts.png) — Changizi junction profiles, JSD heatmap, orthogonality artifact & symmetry
   - [`fig05_embedding_clustering_and_nearest_matches.png`](outputs/figures/fig05_embedding_clustering_and_nearest_matches.png) — 2D PCA, silhouette curve (`k=2..20`), and nearest Katakana/Math/Speckle matches
   - [`fig06_phase2_arms_verification.png`](outputs/figures/fig06_phase2_arms_verification.png) — Phase 2 Arms A–F, exact Arm A vs. B Fourier PSD match (`rel-L2 = 8.73e-10`), and Goodman vs. Gaussian PDF check
+  - [`fig_phase1b_clip_dinov2_speckle_null.png`](outputs/figures/fig_phase1b_clip_dinov2_speckle_null.png) — **Phase 1B (L4 Complete):** CLIP ViT-L/14 max cosine across `100,352` GPU Goodman 650 nm speckle-V1 crops (`phase1b_summary.json`)
 
 ## Two Questions Examined Strictly
 

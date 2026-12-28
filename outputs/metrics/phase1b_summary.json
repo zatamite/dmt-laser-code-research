@@ -1,0 +1,95 @@
+{
+  "priming_convergence": {
+    "CLIP": {
+      "mean_a": 0.8694,
+      "mean_b": 0.9084,
+      "diff": -0.039,
+      "perm_p": 0.0002
+    },
+    "DINOv2": {
+      "mean_a": 0.5493,
+      "mean_b": 0.6541,
+      "diff": -0.1048,
+      "perm_p": 0.0002
+    }
+  },
+  "nearest_neighbor_top1_mean_cos": {
+    "CLIP": {
+      "Katakana": 0.9241,
+      "Hebrew": 0.9253,
+      "Latin": 0.9128,
+      "Greek": 0.9178,
+      "Math_Ops": 0.925,
+      "Random_Strokes": 0.9409,
+      "DMT_site_svgs": 0.923
+    },
+    "DINOv2": {
+      "Katakana": 0.732,
+      "Hebrew": 0.7073,
+      "Latin": 0.6908,
+      "Greek": 0.6802,
+      "Math_Ops": 0.7115,
+      "Random_Strokes": 0.7596,
+      "DMT_site_svgs": 0.6674
+    }
+  },
+  "silhouette_k6": {
+    "CLIP": {
+      "DMT_drawn": 0.0839,
+      "DMT_laser": 0.0748,
+      "Katakana": 0.0862,
+      "Math_Ops": 0.0847,
+      "Random_Strokes": 0.0729
+    },
+    "DINOv2": {
+      "DMT_drawn": 0.0468,
+      "DMT_laser": 0.1158,
+      "Katakana": 0.1581,
+      "Math_Ops": 0.1052,
+      "Random_Strokes": 0.102
+    }
+  },
+  "speckle_null_100k_crops": {
+    "total_crops": 100352,
+    "max_clip_cos_stats": {
+      "DMT_drawn": {
+        "mean": 0.9226,
+        "median": 0.9292,
+        "min": 0.833,
+        "max": 0.9596
+      },
+      "DMT_site_svgs": {
+        "mean": 0.9201,
+        "median": 0.927,
+        "min": 0.8548,
+        "max": 0.9484
+      },
+      "Katakana": {
+        "mean": 0.9145,
+        "median": 0.9156,
+        "min": 0.885,
+        "max": 0.9444
+      },
+      "Hebrew": {
+        "mean": 0.93,
+        "median": 0.9337,
+        "min": 0.8994,
+        "max": 0.9548
+      },
+      "Math_Ops": {
+        "mean": 0.9132,
+        "median": 0.9242,
+        "min": 0.6901,
+        "max": 0.946
+      },
+      "Random_Strokes": {
+        "mean": 0.9368,
+        "median": 0.9383,
+        "min": 0.8612,
+        "max": 0.9682
+      }
+    },
+    "dmt_laser_vs_random_mwu_p": 0.171908,
+    "dmt_drawn_vs_katakana_mwu_p": 0.002912
+  }
+}
